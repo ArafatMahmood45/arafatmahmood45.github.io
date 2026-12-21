@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tallygrove Automation | Daily reports for independent retailers</title>
+<meta name="description" content="Turn branch spreadsheets into a daily sales, profit and stock report. Try a free example with three fictional stores.">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header><a class="logo" href="#top"><i></i>Tallygrove <small>Automation</small></a><nav><a href="#demo">Demo</a><a href="#pilot">How it works</a><a href="#about">About</a></nav><a class="talk" href="#contact">Talk to Arafat ↗</a></header>
+<main id="top"><section class="hero">
+<div><small>Retail reporting &nbsp; / &nbsp; Canada + Nigeria</small>
+<h1>Three stores.<br>One clear <em>daily report.</em></h1>
+<p>Still combining sales sheets by hand? I build reporting tools that bring your branches together, calculate gross profit and flag products running low.</p>
+<a class="btn" href="#demo">Try the sample report ↓</a> <a class="more" href="#pilot">See the pilot</a></div>
+<div class="art"><svg viewBox="0 0 480 380" role="img" aria-label="Three neighbourhood shops with different coloured awnings" xmlns="http://www.w3.org/2000/svg">
+<defs><g id="shop" stroke="#123d33" stroke-width="3" stroke-linejoin="round"><rect x="0" y="0" width="144" height="147" fill="#fff8dc"/><rect x="10" y="65" width="72" height="68" fill="#9ed6c6"/><path d="M22 108l31-31m-19 37 27-27" stroke="white"/><rect x="93" y="65" width="39" height="82" fill="#245e51"/><path d="M101 75h23v40h-23z" fill="#c7e8d7"/><path d="M0 23h144l8 30H-8Z" fill="currentColor"/><path d="M19 23l-6 30h21l3-30m20 0-2 30h22V23m20 0 3 30h21l-5-30" fill="#fff9e7" stroke="none"/><path d="M-8 53h160" /><path d="M46 11h52" stroke-width="5"/></g></defs>
+<circle cx="345" cy="86" r="49" fill="#ef905f"/><path d="M0 232 Q120 5 265 188 T480 160V360H0" fill="#a5c78f"/>
+<use href="#shop" x="16" y="172" color="#ff9968"/><use href="#shop" x="320" y="172" color="#e9b747"/><g transform="translate(150 135) scale(1.25)"><use href="#shop" color="#62ac88"/></g><path d="M0 320H480" stroke="#123d33" stroke-width="4"/><path d="M0 322H480V380H0" fill="#427965"/><path d="M0 354H480" stroke="#fdf8de" stroke-width="4" stroke-dasharray="32 20"/></svg>
+<div class="strip"><span>Market<strong>$1,500</strong></span><span>Harbour<strong>$1,200</strong></span><span>Park<strong>$720</strong></span></div></div>
+</section>
+<div class="dark" id="demo"><section><small>Interactive demo &nbsp; / &nbsp; Fictional stores</small><h2>What sold today?</h2><p>Change the units sold or stock left at Market. Watch the report update. The other two stores stay the same.</p>
+<div class="panel"><div class="row"><label>Market units sold <input type="number" min="0" max="99999" id="units" value="30"></label><label>Market stock left <input id="stock" type="number" min="0" max="99999" value="4"></label><label>Currency <select id="currency"><option>CAD</option><option>NGN</option></select></label><button id="reset">Reset example</button></div>
+<p id="mode"></p><div id="stats"></div><div id="bars"></div>
+<details><summary>Try a spreadsheet instead</summary><p>Use fictional data only. Download the template and change the figures. Select up to five .xlsx files under 3 MB each. This browser reads the first sheet locally. Nothing is uploaded.</p><p>Use one currency, one total per date, store and SKU, net unit price before tax, unit cost and closing stock. Only the latest day appears. Confirm every expected store is present. Returns and formulas are unsupported.</p><button id="template">Excel template ↓</button> <input type="file" id="book" aria-label="Select spreadsheets" multiple accept=".xlsx"><button id="refresh">Run report</button></details>
+<details open><summary>Manager’s daily summary</summary><pre id="result" aria-live="polite"></pre></details>
+<button id="save">Download summary ↓</button> <button id="draft">Open email draft ↗</button>
+<p>Gross profit excludes overhead. Check your totals before sharing. You choose the email recipient and send the message yourself.</p></div></section></div>
+<section id="pilot"><small>How it works</small><h2>Start with one repetitive task.</h2><div class="steps"><article><small>01 / Discovery</small><h3>Show me your routine</h3>On a free 20-minute call, walk me through yesterday’s report. We’ll identify where you spend the most time.</article><article><small>02 / Build</small><h3>Adapt the report</h3>I map your spreadsheet layout, agree on the calculations with you and check two sample days against your totals.</article><article><small>03 / Handover</small><h3>Run it with your team</h3>You get a dashboard, an email draft, one revision and a walkthrough. Scheduled imports and delivery are separate options.</article></div>
+<div class="offer"><strong>Retail pilot · from CA$500</strong>One Excel format, up to three branches. Ask for a quote in naira. We agree on scope and fees before work starts.</div></section>
+<section id="about"><small>About the consultancy</small><h2>Hi, I’m Arafat Mahmood.</h2><p>I’m an Ontario-based data engineer with experience in payments and business analytics. I help shop owners in Canada and Nigeria simplify recurring reports using the files their teams already produce.</p><a href="https://www.linkedin.com/in/arafat-mahmood-3b0208213/">LinkedIn ↗</a> &nbsp; <a href="https://github.com/ArafatMahmood45/arafatmahmood45.github.io/tree/main/automation">Demo on GitHub ↗</a></section>
+<div class="dark" id="contact"><section><small>Free 20-minute introduction</small><h2>What slows you down at closing time?</h2><p>Tell me how many stores you run and what you do by hand. Please leave out customer records, financial files and passwords.</p><a class="btn" href="mailto:mahmoodarafat08@gmail.com?subject=Retail%20reporting%20intro">Request a call by email ↗</a><p>mahmoodarafat08@gmail.com</p></section></div></main>
+<script src="exceljs.min.js"></script><script src="report.js"></script></body></html>
